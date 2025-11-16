@@ -1,0 +1,1 @@
+This is a non-commercial project that aims to meet the needs of my close circle for a safe, free platform for learning how to trade stocks and cryptocurrencies.
